@@ -24,7 +24,7 @@
 
 
 ## 📚 Medien sortieren
-- [[Web & Android|Web-Android]]
+- [[Discover Funktion Web & Android|Web-Android]]
 
 ---
 
