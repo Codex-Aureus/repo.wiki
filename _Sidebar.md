@@ -8,17 +8,15 @@
 - [[Apple TV|Plex App – Apple TV Setup]]
 - [[iOS|Plex App – iOS Setup]]
 
-## 🆘 Hilfe & typische Probleme
-- [[DTS / Kein Ton|DTS / Kein Ton – LG, Samsung, Hisense, Plex TV App]]
-- [[4K-Versionen finden|Auf der Suche nach 4K-Versionen in Plex]]
+## 🆘 Hilfe & ...   <-- Titel passt du später selbst an
+- [[Kein Ton (DTS)|DTS / Kein Ton – LG, Samsung, Hisense, Plex TV App]]
+- [[4K-Suche|Auf der Suche nach 4K-Versionen in Plex]]
 - [[Plex Einladung|Warum funktioniert die Plex Einladung nicht?]]
 
-
 ## 🔍 Plex Funktionen erklärt
-- [[Discover – Mobile App|Was läuft bei den Streaming-Diensten? (Mobile App)]]
-- [[Discover – TV App|Was läuft bei den Streaming-Diensten? (TV App)]]
+- [[Discover – Mobile|Was läuft bei den Streaming-Diensten? (Mobile App)]]
+- [[Discover – TV|Was läuft bei den Streaming-Diensten? (TV App)]]
 - [[Discover – Browser|Was läuft bei den Streaming-Diensten? (Browser)]]
-
 
 ## 📚 Medien sortieren
 - [[Filme & Serien sortieren|Filme & Serien richtig sortieren (Web + Android App)]]
