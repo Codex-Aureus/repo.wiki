@@ -1,4 +1,4 @@
-# 📚 Filme & Serien richtig sortieren (Web & Android TV App)
+# 📚 Filme & Serien richtig sortieren
 
 Um in Plex aktuelle Filme, Serien oder andere Inhalte schnell zu finden, sollte die Sortierung in der Mediathek angepasst werden.
 
