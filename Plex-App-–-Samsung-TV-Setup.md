@@ -64,7 +64,7 @@ Diese Anleitung zeigt die empfohlenen Einstellungen für die Plex App auf Samsun
 - **Logdatei einblenden:** ✘  
 - **Logge zum Medienserver:** Deaktiviert  
 - **Protokoll-Level:** Debug  
-- **App Zurücksetzen**
+- **App Zurücksetzen:** Nur wenn nötig
 
 ---
 
