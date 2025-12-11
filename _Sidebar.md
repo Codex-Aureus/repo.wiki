@@ -24,7 +24,7 @@
 
 
 ## 📚 Medien sortieren
-- [[Web-Android|Filme & Serien richtig sortieren]]
+- [[Web-Android|Filme und Serien richtig sortieren]]
 
 ---
 
