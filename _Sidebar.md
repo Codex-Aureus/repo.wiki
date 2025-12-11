@@ -9,9 +9,6 @@
 - [[Apple TV|Plex-App-Apple-TV-Setup]]
 - [[iOS|Plex-App-iOS-Setup]]
 
-
-
-
 ## 🆘 Hilfe & typische Probleme
 - [[Kein Ton (DTS)|DTS-Kein-Ton-LG-Samsung-Hisense-Plex-TV-App]]
 - [[4K-Suche|Plex-4K-Versionen-Suche]]
@@ -22,10 +19,11 @@
 - [[Discover – TV|Streamingdienste-TV]]
 - [[Discover – Browser|Streamingdienste-Browser]]
 
-
 ## 📚 Medien sortieren
 - [[Web-Android|Filme und Serien richtig sortieren]]
 
+## 💰 Crypto – Einstieg & Kauf
+- [[Wie kaufe ich Crypto|Wie-kaufe-ich-Crypto]]
 ---
 
 [[🏠 Zur Startseite|Home]]
