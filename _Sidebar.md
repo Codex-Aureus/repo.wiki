@@ -17,7 +17,7 @@
 - [[4K-Suche|Plex-4K-Versionen-Suche]]
 - [[Plex Einladung|Plex-Einladung-funktioniert-nicht]]
 
-## 🔍 Plex-Discover Funktionen erklärt
+## 🔍 Plex-Discover erklärt
 - [[Discover – Mobile|Streamingdienste-Mobile]]
 - [[Discover – TV|Streamingdienste-TV]]
 - [[Discover – Browser|Streamingdienste-Browser]]
