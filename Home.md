@@ -1,10 +1,9 @@
 # Plex Hilfe & Setup Wiki
 
-
 Willkommen im Plex Hilfe & Setup Wiki.
 
 Hier findest du kompakte Anleitungen, Setups und Problemlösungen für alle gängigen Plex-Apps und Geräte.  
-Die Inhalte stammen aus den meistgefragten Themen im Discord und wurden hier übersichtlich zusammengefasst.
+Alle Inhalte stammen aus häufigen Support-Themen im Discord und wurden hier übersichtlich zusammengefasst.
 
 ---
 
@@ -27,7 +26,7 @@ Häufige Probleme und schnelle Lösungen:
 
 - **DTS / Kein Ton – LG, Samsung, Hisense, Plex TV App**
 - **Auf der Suche nach 4K-Versionen in Plex**
-- **Warum funktioniert die Plex Einladung nicht?**
+- **Warum funktioniert die Plex-Einladung nicht?**
 
 ---
 
