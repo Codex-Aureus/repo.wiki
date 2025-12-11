@@ -4,6 +4,7 @@
 - [[LG / Hisense|Plex App – LG / Hisense / Smart TVs]]
 - [[Samsung TV|Plex App – Samsung TV Setup]]
 - [[Android Mobile|Plex App – Android Mobile Setup]]
+- [[Android Mobile|Plex-Android-Mobile-Setup]]
 - [[Android TV|Plex App – Android TV Setup]]
 - [[Apple TV|Plex App – Apple TV Setup]]
 - [[iOS|Plex App – iOS Setup]]
