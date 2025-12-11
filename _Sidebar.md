@@ -23,4 +23,4 @@
 
 ---
 
-[[Home|🏠 Zur Startseite]]
+[[🏠 Zur Startseite|Home]]
