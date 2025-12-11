@@ -24,7 +24,7 @@
 
 
 ## 📚 Medien sortieren
-- [[Discover Funktion Web & Android|Web-Android]]
+- [[Filme & Serien richtig sortieren|Web-Android]]
 
 ---
 
