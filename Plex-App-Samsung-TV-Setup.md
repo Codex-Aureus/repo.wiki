@@ -14,8 +14,7 @@ Diese Anleitung zeigt die empfohlenen Einstellungen für die Plex App auf Samsun
 
 ## 🎛️ Erfahrung
 
-- **Automatisch anmelden:** ✔  
-- **Uhr**  
+- **Automatisch anmelden:** ✔   
 - **Zeitdarstellung:** 12-Stunden-Format  
 - **"Gesehen"-Anzeiger für persönliche…:** Filme / Serien  
 - **Reiter merken:** ✘  
