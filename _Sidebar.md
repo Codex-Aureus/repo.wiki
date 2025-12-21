@@ -27,7 +27,6 @@
 - [[TiviMate|IPTV-TiviMate-Setup]]
 - [[IBO Player|IPTV-IBO-Player-Setup]]
 - [[Smart IPTV (SIPTV)|IPTV-Smart-IPTV-Setup]]
-- [[Weitere Player|IPTV-Weitere-Player]]
 
 ## 💰 Crypto – Einstieg & Kauf
 - [[Wie kaufe ich Crypto|Wie-kaufe-ich-Crypto]]
