@@ -1,15 +1,17 @@
 # Plex Hilfe & Setup Wiki
 
-Willkommen im Plex Hilfe & Setup Wiki.
+Willkommen im **Plex Hilfe & Setup Wiki**.
 
-Hier findest du kompakte Anleitungen, Setups und Problemlösungen für alle gängigen Plex-Apps und Geräte.  
-Alle Inhalte stammen aus häufigen Support-Themen im Discord und wurden hier übersichtlich zusammengefasst.
+Hier findest du kompakte Anleitungen, Setups und Problemlösungen für **Plex-Apps**, **Geräte**  
+sowie ergänzende **IPTV-Player-Anleitungen** zur technischen Nutzung von Abspielsoftware.
+
+Alle Inhalte basieren auf häufigen Support-Themen aus dem Discord und wurden hier übersichtlich zusammengefasst.
 
 ---
 
-## 📺 Geräte-Setups
+## 📺 Plex – Geräte-Setups
 
-Anleitungen für die Einrichtung der Plex App auf verschiedenen Geräten:
+Anleitungen für die Einrichtung der **Plex App** auf verschiedenen Geräten:
 
 - **Plex App – LG / Hisense / Smart TVs**
 - **Plex App – Samsung TV Setup**
@@ -20,7 +22,7 @@ Anleitungen für die Einrichtung der Plex App auf verschiedenen Geräten:
 
 ---
 
-## 🔧 Fehlerbehebung
+## 🔧 Plex – Fehlerbehebung
 
 Häufige Probleme und schnelle Lösungen:
 
@@ -30,9 +32,9 @@ Häufige Probleme und schnelle Lösungen:
 
 ---
 
-## 🔍 Plex Funktionen erklärt
+## 🔍 Plex – Funktionen erklärt
 
-Verständlich erklärt – oft gestellte Fragen:
+Verständlich erklärt – häufig gestellte Fragen:
 
 - **Was läuft bei den Streaming-Diensten? (Discover – Mobile App)**
 - **Was läuft bei den Streaming-Diensten? (Discover – TV App)**
@@ -40,13 +42,29 @@ Verständlich erklärt – oft gestellte Fragen:
 
 ---
 
-## 📚 Medien richtig sortieren
+## 📚 Plex – Medien richtig sortieren
 
 - **Filme & Serien richtig sortieren (Web + Android App)**
+
+---
+
+## 📡 IPTV – Player & Einrichtung
+
+Technische Anleitungen zur Nutzung von **IPTV-Player-Software**  
+(z. B. für Smart TVs, Android TV, Fire TV oder Mobile Geräte).
+
+⚠️ IPTV-Player sind **reine Abspielprogramme** und enthalten **keine Inhalte oder Kanäle**.
+
+- **IPTV-Player – Übersicht**
+- **TiviMate – Installation & Einrichtung**
+- **IBO Player – Installation & Einrichtung**
+- **Smart IPTV (SIPTV) – Installation & Einrichtung**
 
 ---
 
 ## ℹ️ Über dieses Wiki
 
 Dieses Wiki wird fortlaufend erweitert.  
-Ziel: schnelle, klare und verständliche Hilfe ohne unnötige Infos.
+Ziel ist eine **klare, sachliche und praxisnahe Hilfe**  
+für Plex-Nutzer und die **technische Nutzung unterstützender Abspielsoftware**  
+– ohne unnötige Informationen oder Anbieterbezug.
