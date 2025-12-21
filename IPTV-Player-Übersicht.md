@@ -1,22 +1,22 @@
 # 📡 IPTV-Player – Übersicht
 
-Installation und Einrichtung von IPTV-Player-Apps wie **TiviMate**, **IBO Player** und **Smart IPTV** auf verschiedenen Geräten  
-(Android, Apple TV / Mobile, Fire TV, Linux, Smart TV (Samsung / LG) …).
+Installation und technische Einrichtung von IPTV-Player-Apps wie **TiviMate**, **IBO Player** und **Smart IPTV**  
+auf verschiedenen Geräten (Android, Apple TV / Mobile, Fire TV, Linux, Smart TV – Samsung / LG).
 
-⚠️ **Wichtiger Hinweis:**  
-Diese Apps liefern **keine Inhalte oder Kanäle**.  
-Du benötigst immer eine **gültige Playlist** (z. B. **M3U-URL** oder **Xtream Codes**) von einem IPTV-Anbieter.
+Diese Seite beschreibt **ausschließlich die Nutzung von Abspielsoftware**.  
+Diese Wiki selbst stellt **keine Inhalte oder Kanäle** bereit.
 
 ---
 
 ## 1️⃣ Allgemeines vorab
 
-- Stelle sicher, dass dein Gerät mit dem Internet verbunden ist.
-- Du hast Zugriff auf einen App-Store oder eine alternative Installationsmöglichkeit (z. B. Sideload bei Fire TV).
-- Halte deine Playlist-Daten bereit:
-  - M3U-Link **oder**
+- Dein Gerät muss mit dem Internet verbunden sein.
+- Du benötigst Zugriff auf einen App-Store oder eine alternative Installationsmöglichkeit  
+  (z. B. Sideload bei Fire TV).
+- Für die Nutzung ist eine **eigene Playlist** erforderlich:
+  - M3U-URL **oder**
   - Server / Benutzer / Passwort (Xtream Codes)
-- Achte auf eine stabile Internetverbindung – IPTV benötigt Bandbreite.
+- Eine stabile Internetverbindung wird empfohlen, da IPTV eine erhöhte Bandbreite benötigt.
 
 ---
 
@@ -28,20 +28,32 @@ Du benötigst immer eine **gültige Playlist** (z. B. **M3U-URL** oder **Xtream 
 
 ---
 
-## 5️⃣ Hinweise für andere Plattformen
+## 3️⃣ Hinweise für andere Plattformen
 
-- **Apple TV / iOS / Mobile:**  
-  Viele Player sind im iOS App Store verfügbar oder über alternative Wege installierbar.
-- **Linux / PC:**  
+- **Apple TV / iOS / Mobile**  
+  Verfügbarkeit abhängig vom jeweiligen App Store und der Region.
+- **Linux / PC**  
   Teilweise native Player oder Nutzung über Emulatoren möglich.
-- **Fire TV / Android TV Boxen:**  
-  Falls nicht im Store vorhanden → Sideload (z. B. Downloader-App).
+- **Fire TV / Android TV Boxen**  
+  Falls nicht im Store vorhanden → Installation per Sideload (z. B. Downloader-App).
 
 ---
 
-## 6️⃣ Rechtliche & Sicherheits-Hinweise
+## ⚖️ Rechtliches & Sicherheit
 
-- IPTV-Player sind **reine Abspiel-Apps**
-- Inhalte stammen ausschließlich aus deiner Playlist
-- Kostenlose Listen sind häufig urheberrechtlich problematisch
-- Verwende sichere Passwörter und halte Apps & Geräte aktuell
+- IPTV-Player sind **reine Abspiel-Apps** und enthalten **keine eigenen Inhalte, Kanäle oder Streams**.
+- Alle Inhalte werden ausschließlich über **eigene Playlists** eingebunden  
+  (z. B. M3U-URL oder Xtream-Codes).
+- Diese Dokumentation dient ausschließlich der **technischen Einrichtung und Nutzung von Software**.
+- Es werden **keine Anbieter empfohlen, vermittelt oder beworben**.
+- Die Verantwortung für die **Rechtmäßigkeit der genutzten Inhalte** liegt vollständig beim Nutzer.
+- Kostenlose oder frei verfügbare Playlists können **urheberrechtlich problematisch** sein.
+- Die hier bereitgestellten Informationen stellen **keine Rechtsberatung** dar.
+- Die Nutzung erfolgt auf **eigene Verantwortung**.
+
+### 🔐 Sicherheit & Datenschutz
+
+- Verwende **starke, individuelle Passwörter** für IPTV-Zugänge.
+- Teile Zugangsdaten, MAC-Adressen oder Device-Keys **nicht mit Dritten**.
+- Halte Apps, Geräte und Betriebssysteme **regelmäßig aktuell**, um Sicherheitslücken zu vermeiden.
+- Nutze nach Möglichkeit **vertrauenswürdige Netzwerke** und sichere Internetverbindungen.
