@@ -28,6 +28,9 @@
 - [[IBO Player|IPTV-IBO-Player-Setup]]
 - [[Smart IPTV (SIPTV)|IPTV-Smart-IPTV-Setup]]
 
+## 🛰️ Enigma2 & Receiver
+- [[SoftCSA (CSA-ALT)|SoftCSA-Enigma2]]
+
 ## 💰 Crypto – Einstieg & Kauf
 - [[Wie kaufe ich Crypto|Wie-kaufe-ich-Crypto]]
 ---
