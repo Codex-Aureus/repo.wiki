@@ -2,12 +2,13 @@
 
 ## Überblick
 
-Dieses Wiki dient als strukturierte Sammlung technischer Anleitungen, Setups  
-und Problemlösungen zu **Medien-, Abspiel- und Receiver-Software**  
-sowie ergänzenden Themen aus dem technischen Umfeld.
+Dieses Wiki bündelt kompakte Anleitungen, Setups und Problemlösungen zu  
+Medien- und Abspielsoftware, Receiver-Technik sowie ergänzenden Themen  
+wie **Plex**, **IPTV-Player**, **Enigma2 / SoftCSA** und **Crypto-Grundlagen**.
 
-Der Fokus liegt auf **praxisnaher Nutzung**, **klaren Erklärungen**  
-und **nachvollziehbaren Konfigurationen**.
+Alle Inhalte sind sachlich, technisch und praxisnah aufgebaut  
+und dienen als strukturierte Wissenssammlung für unterschiedliche  
+medien- und technikorientierte Anwendungsbereiche.
 
 ---
 
