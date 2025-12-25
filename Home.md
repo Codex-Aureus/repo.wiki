@@ -2,69 +2,91 @@
 
 Willkommen im **Plex Hilfe & Setup Wiki**.
 
-Hier findest du kompakte Anleitungen, Setups und Problemlösungen für **Plex-Apps**, **Geräte**  
-sowie ergänzende **IPTV-Player-Anleitungen** zur technischen Nutzung von Abspielsoftware.
+Dieses Wiki bietet kompakte Anleitungen, Setups und Problemlösungen rund um  
+**Plex**, **typische Fehlerbilder**, **Discover-Funktionen** sowie ergänzende  
+**Abspiel- und Receiver-Themen** (IPTV-Player, Enigma2).
 
-Alle Inhalte basieren auf häufigen Support-Themen aus dem Discord und wurden hier übersichtlich zusammengefasst.
+Alle Inhalte basieren auf häufigen Support-Themen aus dem Discord  
+und wurden bewusst **klar, sachlich und praxisnah** aufgebaut.
 
 ---
 
-## 📺 Plex – Geräte-Setups
+## 📺 Plex-Geräte-Setups
 
 Anleitungen für die Einrichtung der **Plex App** auf verschiedenen Geräten:
 
-- **Plex App – LG / Hisense / Smart TVs**
-- **Plex App – Samsung TV Setup**
-- **Plex App – Android Mobile Setup**
-- **Plex App – Android TV Setup**
-- **Plex App – Apple TV Setup**
-- **Plex App – iOS Setup**
+- [[LG / Hisense|Plex-App-LG-Hisense-Smart-TVs]]
+- [[Samsung TV|Plex-App-Samsung-TV-Setup]]
+- [[Android TV|Plex-App-Android-TV-Setup]]
+- [[Android Mobile|Plex-Android-Mobile-Setup]]
+- [[Apple TV|Plex-App-Apple-TV-Setup]]
+- [[iOS|Plex-App-iOS-Setup]]
 
 ---
 
-## 🔧 Plex – Fehlerbehebung
+## 🆘 Hilfe & typische Probleme
 
-Häufige Probleme und schnelle Lösungen:
+Schnelle Lösungen für häufige Plex-Probleme:
 
-- **DTS / Kein Ton – LG, Samsung, Hisense, Plex TV App**
-- **Auf der Suche nach 4K-Versionen in Plex**
-- **Warum funktioniert die Plex-Einladung nicht?**
-
----
-
-## 🔍 Plex – Funktionen erklärt
-
-Verständlich erklärt – häufig gestellte Fragen:
-
-- **Was läuft bei den Streaming-Diensten? (Discover – Mobile App)**
-- **Was läuft bei den Streaming-Diensten? (Discover – TV App)**
-- **Was läuft bei den Streaming-Diensten? (Discover – Browser)**
+- [[Kein Ton (DTS)|DTS-Kein-Ton-LG-Samsung-Hisense-Plex-TV-App]]
+- [[4K-Suche|Plex-4K-Versionen-Suche]]
+- [[Plex Einladung|Plex-Einladung-funktioniert-nicht]]
 
 ---
 
-## 📚 Plex – Medien richtig sortieren
+## 🔍 Plex-Discover erklärt
 
-- **Filme & Serien richtig sortieren (Web + Android App)**
+Erklärungen zur **Discover-Funktion** in Plex je nach Plattform:
+
+- [[Discover – Mobile|Streamingdienste-Mobile]]
+- [[Discover – TV|Streamingdienste-TV]]
+- [[Discover – Browser|Streamingdienste-Browser]]
 
 ---
 
-## 📡 IPTV – Player & Einrichtung
+## 📚 Medien sortieren
 
-Technische Anleitungen zur Nutzung von **IPTV-Player-Software**  
-(z. B. für Smart TVs, Android TV, Fire TV oder Mobile Geräte).
+Grundlagen zur korrekten Struktur von Medien:
 
-⚠️ IPTV-Player sind **reine Abspielprogramme** und enthalten **keine Inhalte oder Kanäle**.
+- [[Filme und Serien richtig sortieren (Web & Android)|Filme und Serien richtig sortieren]]
 
-- **IPTV-Player – Übersicht**
-- **TiviMate – Installation & Einrichtung**
-- **IBO Player – Installation & Einrichtung**
-- **Smart IPTV (SIPTV) – Installation & Einrichtung**
+---
+
+## 📡 IPTV-Player Anleitungen
+
+Technische Anleitungen zur Nutzung von **IPTV-Playern**  
+(z. B. auf Smart TVs, Android TV oder mobilen Geräten).
+
+⚠️ IPTV-Player sind **reine Abspielprogramme**  
+und enthalten **keine Inhalte oder Kanäle**.
+
+- [[Übersicht IPTV-Player|IPTV-Player-Übersicht]]
+- [[TiviMate|IPTV-TiviMate-Setup]]
+- [[IBO Player|IPTV-IBO-Player-Setup]]
+- [[Smart IPTV (SIPTV)|IPTV-Smart-IPTV-Setup]]
+
+---
+
+## 🛰️ Enigma2 & Receiver
+
+Technische Informationen rund um **Enigma2-basierte Receiver**,  
+insbesondere zu **Entschlüsselung**, **Performance** und **Receiver-Funktionen**.
+
+- [[SoftCSA (CSA-ALT)|SoftCSA-Enigma2]]
+
+---
+
+## 💰 Crypto – Einstieg & Kauf
+
+Grundlegende Informationen zum Einstieg in Kryptowährungen:
+
+- [[Wie kaufe ich Crypto|Wie-kaufe-ich-Crypto]]
 
 ---
 
 ## ℹ️ Über dieses Wiki
 
 Dieses Wiki wird fortlaufend erweitert.  
-Ziel ist eine **klare, sachliche und praxisnahe Hilfe**  
-für Plex-Nutzer und die **technische Nutzung unterstützender Abspielsoftware**  
-– ohne unnötige Informationen oder Anbieterbezug.
+Ziel ist eine **strukturierte, nachvollziehbare Wissenssammlung**  
+für Plex-Nutzer und angrenzende technische Themen  
+– ohne Anbieterbindung, ohne Werbung, ohne unnötige Inhalte.
