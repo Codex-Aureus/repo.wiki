@@ -1,13 +1,13 @@
-# Plex Hilfe & Setup Wiki
+# Media & Technik – Hilfe & Setup Wiki
 
-Willkommen im **Plex Hilfe & Setup Wiki**.
+## Überblick
 
-Dieses Wiki bietet kompakte Anleitungen, Setups und Problemlösungen rund um  
-**Plex**, **typische Fehlerbilder**, **Discover-Funktionen** sowie ergänzende  
-**Abspiel- und Receiver-Themen** (IPTV-Player, Enigma2).
+Dieses Wiki dient als strukturierte Sammlung technischer Anleitungen, Setups  
+und Problemlösungen zu **Medien-, Abspiel- und Receiver-Software**  
+sowie ergänzenden Themen aus dem technischen Umfeld.
 
-Alle Inhalte basieren auf häufigen Support-Themen aus dem Discord  
-und wurden bewusst **klar, sachlich und praxisnah** aufgebaut.
+Der Fokus liegt auf **praxisnaher Nutzung**, **klaren Erklärungen**  
+und **nachvollziehbaren Konfigurationen**.
 
 ---
 
